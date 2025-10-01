@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Ship My Parcel</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+ 
+  <div class="nav">
+    <img class="logo" src="logo 2.0.png" alt="logo" width="120">
+    <nav>
+      <ul class="nav-links">
+        <li><a href="#ship">SHIP</a></li>
+        <li><a href="#how">HOW IT WORKS</a></li>
+        <li><a href="#integration">INTEGRATION</a></li>
+        <li><a href="#services">SHIPPING SERVICES</a></li>
+        <li><a href="#signin">SIGN IN</a></li>
+        <li><button class="nav-cta">start shipping</button></li>
+      </ul>
+    </nav>
+    <button id="menu-toggle" class="hamburger" aria-label="menu">☰</button>
+  </div>
+  <div id="mobile-menu" class="mobile-menu">
+    <ul>
+      <li><a href="#ship">SHIP</a></li>
+      <li><a href="#how">HOW IT WORKS</a></li>
+      <li><a href="#integration">INTEGRATION</a></li>
+      <li><a href="#services">SHIPPING SERVICES</a></li>
+      <li><a href="#signin">SIGN IN</a></li>
+    </ul>
+  </div>
+
+  <main class="cont">
+    <div class="mycont" id="ship">
+      <h1>GET THE BEST</h1>
+      <h1>SHIPPING RATES</h1>
+      <h1>FROM TOP COURIERS</h1>
+      <p>No fees, no commitments</p>
+      <p>simply pay for what you ship.</p>
+      <button class="primary-btn">Start Shipping</button>
+    </div>
+
+    <div class="box">
+      <h5>Get a Quick Quote ?</h5>
+      <div class="pkg-typ">
+        <span class="active" data-type="package">package</span>
+        <span data-type="pallet">pallet</span>
+      </div>
+
+      <div class="shipping-row">
+        <div class="input-group">
+          <label for="shipfrom">Ship From</label>
+          <select id="shipfrom">
+            <option value="unitedstates">United States</option>
+            <option value="canada">Canada</option>
+          </select>
+        </div>
+        <div class="input-group">
+          <label for="shipto">Ship To</label>
+          <select id="shipto">
+            <option value="unitedstates">United States</option>
+            <option value="canada">Canada</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="zipcode-row">
+        <div class="input-group">
+          <label for="fromzipcode">From</label>
+          <input type="text" id="fromzipcode" placeholder="Enter Zipcode">
+        </div>
+        <div class="input-group">
+          <label for="tozipcode">To</label>
+          <input type="text" id="tozipcode" placeholder="Enter Zipcode">
+        </div>
+      </div>
+
+      <div class="weight-row">
+        <input type="number" id="weight" placeholder="Enter Weight">
+        <select id="weight-unit">
+          <option value="lbs">LBS</option>
+          <option value="kgs">KGS</option>
+        </select>
+      </div>
+
+      <div class="dimensions-row">
+        <label>Dimensions</label>
+        <input type="text" placeholder="L">
+        <input type="text" placeholder="W">
+        <input type="text" placeholder="H">
+        <p>IN</p>
+      </div>
+
+      <div class="button">
+        <button id="get-quote">GET Quote NOW!</button>
+      </div>
+    </div>
+
+   
+    <section class="img-container" id="partners">
+      <h1>Our Partners</h1>
+      <div class="logos-grid">
+        <img src="logos set 1.svg" alt="Partner Logos 1">
+        <img src="logos set 2.svg" alt="Partner Logos 2">
+        <!-- add more logos if needed -->
+      </div>
+    </section>
+
+    
+    <section id="how" class="section how-it-works">
+      <h2>How It Works</h2>
+      <div class="steps">
+        <div class="step" data-step="1">
+          <h3>Step 1: Enter Info</h3>
+          <p>Fill in the origin, destination, weight, and dimensions.</p>
+        </div>
+        <div class="step" data-step="2">
+          <h3>Step 2: Compare Rates</h3>
+          <p>See quotes from multiple couriers side by side.</p>
+        </div>
+        <div class="step" data-step="3">
+          <h3>Step 3: Book & Ship</h3>
+          <p>Select the best option, print label, and schedule pickup.</p>
+        </div>
+      </div>
+    </section>
+
+   
+    <section id="integration" class="section integration">
+      <h2>Integration</h2>
+      <div class="integration-grid">
+        <div class="integration-item" data-int="api">
+          <h3>API</h3>
+          <p>Use our REST API to integrate quoting & booking.</p>
+        </div>
+        <div class="integration-item" data-int="plugin">
+          <h3>Plugins</h3>
+          <p>Connect with Shopify, WooCommerce, and more.</p>
+        </div>
+        <div class="integration-item" data-int="dashboard">
+          <h3>Dashboard</h3>
+          <p>Manage your shipments, addresses, and history.</p>
+        </div>
+      </div>
+    </section>
+
+   
+    <section id="services" class="section services">
+      <h2>Shipping Services</h2>
+      <div class="services-grid">
+        <div class="service-item" data-service="ground">
+          <h4>Ground Shipping</h4>
+          <p>Reliable delivery across the country at the best cost.</p>
+        </div>
+        <div class="service-item" data-service="express">
+          <h4>Express Shipping</h4>
+          <p>Faster delivery for time-sensitive shipments.</p>
+        </div>
+        <div class="service-item" data-service="freight">
+          <h4>Freight / Pallet</h4>
+          <p>For heavy or oversized loads with LTL / pallet support.</p>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-col">
+        <img src="logo 2.0.png" alt="logo" width="120">
+        <p>Ship My Parcel — competitive rates from top couriers.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Company</h4>
+        <ul>
+          <li><a href="#how">How it works</a></li>
+          <li><a href="#integration">Integration</a></li>
+          <li><a href="#services">Services</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Support</h4>
+        <ul>
+          <li><a href="#">Help Center</a></li>
+          <li><a href="#">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copyright">© <span id="year"></span> Ship My Parcel</div>
+  </footer>
+
+  <!-- Quote Popup -->
+<div id="quote-popup" class="popup">
+  <div class="popup-content">
+    <span id="close-popup" class="popup-close">&times;</span>
+    <h2>Shipping Quote</h2>
+    <p><strong>From:</strong> <span id="popup-from"></span></p>
+    <p><strong>To:</strong> <span id="popup-to"></span></p>
+    <p><strong>Weight:</strong> <span id="popup-weight"></span></p>
+    <p><strong>Estimated Cost:</strong> <span id="popup-price"></span></p>
+    <button id="popup-ok">OK</button>
+  </div>
+</div>
+
+  <script src="script.js"></script>
+</body>
+</html>
